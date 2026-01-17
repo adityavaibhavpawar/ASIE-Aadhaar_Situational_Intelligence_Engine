@@ -1,0 +1,101 @@
+date,state,district,pincode,age_0_5,age_5_17,age_18_greater
+2024-01-01,Karnataka,Bangalore Urban,560001,45,112,203
+2024-01-01,Karnataka,Mysore,570001,23,67,134
+2024-01-01,Tamil Nadu,Chennai,600001,67,145,298
+2024-01-01,Tamil Nadu,Coimbatore,641001,34,89,167
+2024-01-01,Maharashtra,Mumbai,400001,89,234,456
+2024-01-02,Karnataka,Bangalore Urban,560001,48,115,210
+2024-01-02,Karnataka,Mysore,570001,25,70,138
+2024-01-02,Tamil Nadu,Chennai,600001,70,148,305
+2024-01-02,Tamil Nadu,Coimbatore,641001,36,92,172
+2024-01-02,Maharashtra,Mumbai,400001,92,238,465
+2024-01-03,Karnataka,Bangalore Urban,560001,43,110,200
+2024-01-03,Karnataka,Mysore,570001,22,65,130
+2024-01-03,Tamil Nadu,Chennai,600001,65,142,295
+2024-01-03,Tamil Nadu,Coimbatore,641001,33,87,165
+2024-01-03,Maharashtra,Mumbai,400001,87,230,450
+2024-01-04,Karnataka,Bangalore Urban,560001,46,113,205
+2024-01-04,Karnataka,Mysore,570001,24,68,135
+2024-01-04,Tamil Nadu,Chennai,600001,68,146,300
+2024-01-04,Tamil Nadu,Coimbatore,641001,35,90,170
+2024-01-04,Maharashtra,Mumbai,400001,90,235,460
+2024-01-05,Karnataka,Bangalore Urban,560001,44,111,202
+2024-01-05,Karnataka,Mysore,570001,23,66,132
+2024-01-05,Tamil Nadu,Chennai,600001,66,143,297
+2024-01-05,Tamil Nadu,Coimbatore,641001,34,88,168
+2024-01-05,Maharashtra,Mumbai,400001,88,232,455
+2024-01-06,Karnataka,Bangalore Urban,560001,42,109,198
+2024-01-06,Karnataka,Mysore,570001,21,64,128
+2024-01-06,Tamil Nadu,Chennai,600001,64,140,292
+2024-01-06,Tamil Nadu,Coimbatore,641001,32,86,163
+2024-01-06,Maharashtra,Mumbai,400001,86,228,448
+2024-01-07,Karnataka,Bangalore Urban,560001,47,114,207
+2024-01-07,Karnataka,Mysore,570001,25,69,136
+2024-01-07,Tamil Nadu,Chennai,600001,69,147,302
+2024-01-07,Tamil Nadu,Coimbatore,641001,36,91,171
+2024-01-07,Maharashtra,Mumbai,400001,91,236,462
+2024-01-08,Karnataka,Bangalore Urban,560001,45,112,204
+2024-01-08,Karnataka,Mysore,570001,24,67,133
+2024-01-08,Tamil Nadu,Chennai,600001,67,144,299
+2024-01-08,Tamil Nadu,Coimbatore,641001,35,89,169
+2024-01-08,Maharashtra,Mumbai,400001,89,233,458
+2024-01-09,Karnataka,Bangalore Urban,560001,46,113,206
+2024-01-09,Karnataka,Mysore,570001,24,68,135
+2024-01-09,Tamil Nadu,Chennai,600001,68,145,301
+2024-01-09,Tamil Nadu,Coimbatore,641001,35,90,170
+2024-01-09,Maharashtra,Mumbai,400001,90,234,460
+2024-01-10,Karnataka,Bangalore Urban,560001,44,111,203
+2024-01-10,Karnataka,Mysore,570001,23,66,132
+2024-01-10,Tamil Nadu,Chennai,600001,66,143,298
+2024-01-10,Tamil Nadu,Coimbatore,641001,34,88,168
+2024-01-10,Maharashtra,Mumbai,400001,88,232,456
+2024-01-11,Karnataka,Bangalore Urban,560001,45,112,204
+2024-01-11,Karnataka,Mysore,570001,24,67,133
+2024-01-11,Tamil Nadu,Chennai,600001,67,144,299
+2024-01-11,Tamil Nadu,Coimbatore,641001,35,89,169
+2024-01-11,Maharashtra,Mumbai,400001,89,233,458
+2024-01-12,Karnataka,Bangalore Urban,560001,46,113,205
+2024-01-12,Karnataka,Mysore,570001,24,68,134
+2024-01-12,Tamil Nadu,Chennai,600001,68,145,300
+2024-01-12,Tamil Nadu,Coimbatore,641001,35,90,170
+2024-01-12,Maharashtra,Mumbai,400001,90,234,459
+2024-01-13,Karnataka,Bangalore Urban,560001,43,110,201
+2024-01-13,Karnataka,Mysore,570001,22,65,131
+2024-01-13,Tamil Nadu,Chennai,600001,65,142,296
+2024-01-13,Tamil Nadu,Coimbatore,641001,33,87,166
+2024-01-13,Maharashtra,Mumbai,400001,87,230,452
+2024-01-14,Karnataka,Bangalore Urban,560001,44,111,202
+2024-01-14,Karnataka,Mysore,570001,23,66,132
+2024-01-14,Tamil Nadu,Chennai,600001,66,143,297
+2024-01-14,Tamil Nadu,Coimbatore,641001,34,88,167
+2024-01-14,Maharashtra,Mumbai,400001,88,231,454
+2024-01-15,Karnataka,Bangalore Urban,560001,300,112,205
+2024-01-15,Karnataka,Mysore,570001,24,67,134
+2024-01-15,Tamil Nadu,Chennai,600001,67,144,299
+2024-01-15,Tamil Nadu,Coimbatore,641001,35,89,169
+2024-01-15,Maharashtra,Mumbai,400001,89,233,457
+2024-01-16,Karnataka,Bangalore Urban,560001,46,113,205
+2024-01-16,Karnataka,Mysore,570001,24,68,135
+2024-01-16,Tamil Nadu,Chennai,600001,68,145,300
+2024-01-16,Tamil Nadu,Coimbatore,641001,35,90,170
+2024-01-16,Maharashtra,Mumbai,400001,90,234,460
+2024-01-17,Karnataka,Bangalore Urban,560001,45,112,204
+2024-01-17,Karnataka,Mysore,570001,23,67,133
+2024-01-17,Tamil Nadu,Chennai,600001,67,144,299
+2024-01-17,Tamil Nadu,Coimbatore,641001,34,89,169
+2024-01-17,Maharashtra,Mumbai,400001,89,233,458
+2024-01-18,Karnataka,Bangalore Urban,560001,46,113,206
+2024-01-18,Karnataka,Mysore,570001,24,68,135
+2024-01-18,Tamil Nadu,Chennai,600001,68,145,301
+2024-01-18,Tamil Nadu,Coimbatore,641001,35,90,171
+2024-01-18,Maharashtra,Mumbai,400001,90,234,461
+2024-01-19,Karnataka,Bangalore Urban,560001,44,111,203
+2024-01-19,Karnataka,Mysore,570001,23,66,132
+2024-01-19,Tamil Nadu,Chennai,600001,66,143,298
+2024-01-19,Tamil Nadu,Coimbatore,641001,34,88,168
+2024-01-19,Maharashtra,Mumbai,400001,88,232,456
+2024-01-20,Karnataka,Bangalore Urban,560001,45,112,204
+2024-01-20,Karnataka,Mysore,570001,24,67,133
+2024-01-20,Tamil Nadu,Chennai,600001,67,144,299
+2024-01-20,Tamil Nadu,Coimbatore,641001,35,89,169
+2024-01-20,Maharashtra,Mumbai,400001,89,233,458

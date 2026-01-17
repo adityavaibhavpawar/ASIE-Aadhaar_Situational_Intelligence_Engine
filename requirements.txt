@@ -1,0 +1,33 @@
+# ASIE - Aadhaar Situational Intelligence Engine
+# Python Dependencies
+
+# Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Statistical Modeling
+statsmodels>=0.14.0
+scipy>=1.10.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# PDF Reports
+reportlab>=4.0.0
+
+# Interactive Console
+streamlit>=1.28.0
+
+# API Integration
+requests>=2.31.0
+python-dotenv>=1.0.0
+
+# PDF Report Generation
+reportlab>=4.0.0
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+plotly>=5.18.0
