@@ -23,7 +23,7 @@
 
 ##  Executive Summary
 
-**ASIE** (Aadhaar Situational Intelligence Engine) is a next-generation governance analytics platform that goes beyond simple aggregate counting. Instead of just reporting *"Process X is down"*, ASIE tells the story of:
+**ASIE** (Aadhaar Situational Intelligence Engine) is a modern governance analytics platform that goes beyond simple aggregate counting. Instead of just reporting *"Process X is down"*, ASIE tells the story of:
 
 > **"Why it is down, where the anomaly is concentrated, and what pattern it matches."**
 
